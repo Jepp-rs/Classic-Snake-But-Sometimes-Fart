@@ -1,2 +1,7 @@
-# Classic-Snake-But-25--FAT
-A classic game of the classic snake
+# Classic-Snake-But-25%-FAT
+
+Make in C++
+
+Movement with arrows
+
+Goodbye!
